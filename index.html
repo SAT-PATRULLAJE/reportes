@@ -1,1 +1,83 @@
-/*hola mundo*/
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAT – Históricos</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      background: #f8f9fa;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #0a3d62;
+      color: white;
+      padding: 16px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.4rem;
+    }
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.1);
+    }
+    .btn-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+    }
+    a.btn {
+      display: block;
+      text-align: center;
+      padding: 12px;
+      background: #0a3d62;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      border-radius: 8px;
+      transition: background .2s;
+    }
+    a.btn:hover {
+      background: #145a8a;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #666;
+      margin: 24px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SAT – Históricos Mensuales</h1>
+  </header>
+
+  <main>
+    <p>En esta sección podés acceder a los mapas históricos del SAT, organizados por mes. Cada botón abre la visualización correspondiente en el repositorio de GitHub Pages.</p>
+    
+    <div class="btn-grid">
+      <a class="btn" href="https://sat-patrullaje.github.io/enero/" target="_blank">Enero</a>
+      <a class="btn" href="https://sat-patrullaje.github.io/febrero/" target="_blank">Febrero</a>
+      <a class="btn" href="https://sat-patrullaje.github.io/marzo/" target="_blank">Marzo</a>
+      <a class="btn" href="https://sat-patrullaje.github.io/abril/" target="_blank">Abril</a>
+      <a class="btn" href="https://sat-patrullaje.github.io/mayo/" target="_blank">Mayo</a>
+      <a class="btn" href="https://sat-patrullaje.github.io/junio/" target="_blank">Junio</a>
+      <a class="btn" href="https://sat-patrullaje.github.io/julio/" target="_blank">Julio</a>
+    </div>
+  </main>
+
+  <footer>
+    © SAT – Sistema de Análisis Territorial · Derechos Reservados
+  </footer>
+</body>
+</html>
